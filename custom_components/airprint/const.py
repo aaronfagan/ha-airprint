@@ -3,7 +3,6 @@ import re
 DOMAIN = "airprint"
 DEFAULT_PORT = 8099
 UPDATE_INTERVAL = 60
-SUPERVISOR = "http://supervisor"
 SUBENTRY = "printer"
 DEVICE_NAME = "Printer"
 
