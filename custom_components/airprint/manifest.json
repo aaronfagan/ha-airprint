@@ -1,9 +1,9 @@
 {
   "domain": "airprint",
+  "name": "AirPrint",
   "after_dependencies": [
     "hassio"
   ],
-  "name": "AirPrint",
   "codeowners": [
     "@aaronfagan"
   ],
