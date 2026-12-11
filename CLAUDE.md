@@ -24,7 +24,7 @@ The split was arrived at the hard way; do not relitigate it. An add-on's options
 There is no plain SSH into HA OS. Root + `docker` is reached through the Proxmox host and the QEMU guest agent:
 
 ```bash
-ssh pve
+ssh pve-smarthome
 qm guest exec 100 -- /bin/sh -c '<command>'
 # for anything non-trivial, base64 it (emoji and nested quotes do not survive the shell):
 qm guest exec 100 -- /bin/sh -c 'echo <BASE64> | base64 -d | sh'

@@ -13,12 +13,12 @@ set -euo pipefail
 #   scripts/dev.sh integration # integration only (restarts Home Assistant)
 #
 # It reaches the Home Assistant VM through the Proxmox guest agent:
-#   PVE_HOST  ssh alias of the Proxmox host   (default: pve)
+#   PVE_HOST  ssh alias of the Proxmox host   (default: pve-smarthome)
 #   HA_VMID   id of the Home Assistant VM     (default: 100)
 
 cd "$(dirname "$0")/.."
 
-PVE_HOST=${PVE_HOST:-pve}
+PVE_HOST=${PVE_HOST:-pve-smarthome}
 HA_VMID=${HA_VMID:-100}
 SLUG=local_airprint
 WHAT=${1:-all}
